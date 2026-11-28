@@ -1,0 +1,58 @@
+[
+  {
+    "type": "gainers_losers",
+    "images": [
+      "output/leaders_laggards/2026-11-28_gainers_losers_YTD.png"
+    ],
+    "timeframe": "YTD",
+    "tweet_text": "S&P 500 Leaders & Laggards \ud83d\udccb #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "normalized",
+    "images": [
+      "output/normalized/2026-11-28_YTD_0.png",
+      "output/normalized/2026-11-28_YTD_1.png",
+      "output/normalized/2026-11-28_YTD_2.png",
+      "output/normalized/2026-11-28_YTD_3.png"
+    ],
+    "label": "1_40",
+    "tweet_text": "Normalized Price Charts For The 40 Largest S&P 500 Components \ud83d\udcc8 #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "PCAR",
+    "images": [
+      "output/ma/2026-11-28_PCAR_SMA_1y.png",
+      "output/ma/2026-11-28_PCAR_EMA_1y.png"
+    ],
+    "tweet_text": "PCAR SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $PCAR #PCAR #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "EQIX",
+    "images": [
+      "output/ma/2026-11-28_EQIX_SMA_1y.png",
+      "output/ma/2026-11-28_EQIX_EMA_1y.png"
+    ],
+    "tweet_text": "EQIX SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $EQIX #EQIX #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "NOC",
+    "images": [
+      "output/ma/2026-11-28_NOC_SMA_1y.png",
+      "output/ma/2026-11-28_NOC_EMA_1y.png"
+    ],
+    "tweet_text": "NOC SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $NOC #NOC #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  }
+]
