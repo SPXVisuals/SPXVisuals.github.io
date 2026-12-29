@@ -1,0 +1,43 @@
+[
+  {
+    "type": "gainers_losers",
+    "images": [
+      "output/leaders_laggards/2026-12-28_gainers_losers_3y.png"
+    ],
+    "timeframe": "3y"
+  },
+  {
+    "type": "normalized",
+    "images": [
+      "output/normalized/2026-12-28_3y_0.png",
+      "output/normalized/2026-12-28_3y_1.png",
+      "output/normalized/2026-12-28_3y_2.png",
+      "output/normalized/2026-12-28_3y_3.png"
+    ],
+    "label": "1_40"
+  },
+  {
+    "type": "ma",
+    "ticker": "PPL",
+    "images": [
+      "output/ma/2026-12-28_PPL_SMA_1y.png",
+      "output/ma/2026-12-28_PPL_EMA_1y.png"
+    ]
+  },
+  {
+    "type": "ma",
+    "ticker": "NDAQ",
+    "images": [
+      "output/ma/2026-12-28_NDAQ_SMA_1y.png",
+      "output/ma/2026-12-28_NDAQ_EMA_1y.png"
+    ]
+  },
+  {
+    "type": "ma",
+    "ticker": "DOW",
+    "images": [
+      "output/ma/2026-12-28_DOW_SMA_1y.png",
+      "output/ma/2026-12-28_DOW_EMA_1y.png"
+    ]
+  }
+]
