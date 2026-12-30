@@ -1,0 +1,58 @@
+[
+  {
+    "type": "gainers_losers",
+    "images": [
+      "output/leaders_laggards/2026-12-30_gainers_losers_3mo.png"
+    ],
+    "timeframe": "3mo",
+    "tweet_text": "S&P 500 Leaders & Laggards \ud83d\udccb #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "normalized",
+    "images": [
+      "output/normalized/2026-12-30_3mo_0.png",
+      "output/normalized/2026-12-30_3mo_1.png",
+      "output/normalized/2026-12-30_3mo_2.png",
+      "output/normalized/2026-12-30_3mo_3.png"
+    ],
+    "label": "1_40",
+    "tweet_text": "Normalized Price Charts For The 40 Largest S&P 500 Components \ud83d\udcc8 #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "NOC",
+    "images": [
+      "output/ma/2026-12-30_NOC_SMA_1y.png",
+      "output/ma/2026-12-30_NOC_EMA_1y.png"
+    ],
+    "tweet_text": "NOC SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $NOC #NOC #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "CFG",
+    "images": [
+      "output/ma/2026-12-30_CFG_SMA_1y.png",
+      "output/ma/2026-12-30_CFG_EMA_1y.png"
+    ],
+    "tweet_text": "CFG SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $CFG #CFG #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "UNP",
+    "images": [
+      "output/ma/2026-12-30_UNP_SMA_1y.png",
+      "output/ma/2026-12-30_UNP_EMA_1y.png"
+    ],
+    "tweet_text": "UNP SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $UNP #UNP #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  }
+]
