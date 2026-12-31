@@ -1,0 +1,58 @@
+[
+  {
+    "type": "gainers_losers",
+    "images": [
+      "output/leaders_laggards/2026-12-31_gainers_losers_1mo.png"
+    ],
+    "timeframe": "1mo",
+    "tweet_text": "S&P 500 Leaders & Laggards \ud83d\udccb #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "normalized",
+    "images": [
+      "output/normalized/2026-12-31_1mo_0.png",
+      "output/normalized/2026-12-31_1mo_1.png",
+      "output/normalized/2026-12-31_1mo_2.png",
+      "output/normalized/2026-12-31_1mo_3.png"
+    ],
+    "label": "1_40",
+    "tweet_text": "Normalized Price Charts For The 40 Largest S&P 500 Components \ud83d\udcc8 #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "STE",
+    "images": [
+      "output/ma/2026-12-31_STE_SMA_1y.png",
+      "output/ma/2026-12-31_STE_EMA_1y.png"
+    ],
+    "tweet_text": "STE SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $STE #STE #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "F",
+    "images": [
+      "output/ma/2026-12-31_F_SMA_1y.png",
+      "output/ma/2026-12-31_F_EMA_1y.png"
+    ],
+    "tweet_text": "F SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $F #F #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "XEL",
+    "images": [
+      "output/ma/2026-12-31_XEL_SMA_1y.png",
+      "output/ma/2026-12-31_XEL_EMA_1y.png"
+    ],
+    "tweet_text": "XEL SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $XEL #XEL #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  }
+]
