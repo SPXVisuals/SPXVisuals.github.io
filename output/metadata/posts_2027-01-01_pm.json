@@ -1,0 +1,58 @@
+[
+  {
+    "type": "gainers_losers",
+    "images": [
+      "output/leaders_laggards/2027-01-01_gainers_losers_1w.png"
+    ],
+    "timeframe": "1w",
+    "tweet_text": "S&P 500 Leaders & Laggards \ud83d\udccb #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "normalized",
+    "images": [
+      "output/normalized/2027-01-01_1w_0.png",
+      "output/normalized/2027-01-01_1w_1.png",
+      "output/normalized/2027-01-01_1w_2.png",
+      "output/normalized/2027-01-01_1w_3.png"
+    ],
+    "label": "1_40",
+    "tweet_text": "Normalized Price Charts For The 40 Largest S&P 500 Components \ud83d\udcc8 #SPXVisuals $SPY #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "DG",
+    "images": [
+      "output/ma/2027-01-01_DG_SMA_1y.png",
+      "output/ma/2027-01-01_DG_EMA_1y.png"
+    ],
+    "tweet_text": "DG SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $DG #DG #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "AMZN",
+    "images": [
+      "output/ma/2027-01-01_AMZN_SMA_1y.png",
+      "output/ma/2027-01-01_AMZN_EMA_1y.png"
+    ],
+    "tweet_text": "AMZN SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $AMZN #AMZN #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  },
+  {
+    "type": "ma",
+    "ticker": "BALL",
+    "images": [
+      "output/ma/2027-01-01_BALL_SMA_1y.png",
+      "output/ma/2027-01-01_BALL_EMA_1y.png"
+    ],
+    "tweet_text": "BALL SMA & EMA Charts \ud83d\udcc8 #SPXVisuals $BALL #BALL #SPY #SPX #SP500 #SAndP500 #Equities #Stocks #Market #StockMarket #Investing",
+    "tweet_url": "",
+    "tweet_id": "website-only"
+  }
+]
